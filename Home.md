@@ -12,7 +12,7 @@ End Time: 11:55pm
 * Came up with at least one Documentation Tool (two if possible)
 
 
-Action                  Allocated Team Members          Deadline
+Action            >       Allocated Team Members          Deadline
 ***
 Research and Coding     TTO, JA, RIC                    23/08/2023
 
