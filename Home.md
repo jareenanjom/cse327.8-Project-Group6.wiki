@@ -8,7 +8,7 @@
 
 # Decisions
 * HTML, PHP, CSS, JS, MySQL are selected for the project
-* Something is selected as a Framework
+* PHP is selected as a Framework
 
 # Actions
 * Research about at least two coding standards.
