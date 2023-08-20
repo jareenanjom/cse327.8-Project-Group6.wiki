@@ -7,8 +7,8 @@
 **End Time:** 11:55pm
 
 # Decisions
-* HTML, PHP, CSS, JS, MySQL are selected for the project
-* PHP is selected as a Framework
+* HTML, Python, CSS, JS, MySQL are selected for the project
+* Django is selected as a Framework
 
 # Actions
 * Research about at least two coding standards.
