@@ -10,10 +10,6 @@
 **End Time:** 11:55pm
 
 # Decisions
-
-**End Time:** 11:55pm
-
-# Decisions
 * HTML, Python, CSS, JS, MySQL are selected for the project
 * Django is selected as a Framework
 
