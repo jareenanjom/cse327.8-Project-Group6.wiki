@@ -3,9 +3,11 @@
 
 
 
-Software Requirements Specification
-for
-Coffee Shop Management System
+# **Software Requirements Specification**
+# **for**
+
+## Coffee Shop Management System
+
 Prepared by:
 Tahiya Tasneem Oishee (2111637642)
 Jareen Anjom (2112183042)
@@ -14,9 +16,11 @@ Kazi Iftakher Rahman (2111261642)
 Md Saif Hasan (2111430642))
 North South University
 Software Engineering (CSE327)
+
 22 August 2023
+
 1
-Contents
+## Contents
 1 Introduction 2
 1.1 Purpose . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
 1.2 Intended Audience . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
