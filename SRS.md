@@ -7,9 +7,9 @@ Rashik Iram Chowdhury (2111336042)<br/>
 Kazi Iftakher Rahman (2111261642)<br/>
 Md Saif Hasan (2111430642))<br/>
 
-North South University
-Software Engineering (CSE327) <br/>
-22 August 2023
+**North South University**
+**Software Engineering (CSE327) <br/>**
+**22 August 2023**
 
 
 # Chapter 1
