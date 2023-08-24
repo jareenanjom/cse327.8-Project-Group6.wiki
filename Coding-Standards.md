@@ -102,10 +102,10 @@ Use tabs and not spaces. Closing blocks should match the same indentation level 
 
 **Example:**
 
-'<div class="myDiv">'
-'   <h2>Heading</h2>'
-'   <p>Paragraph</p>'
-'</div>'
+`<div class="myDiv">`
+`   <h2>Heading</h2>`
+`   <p>Paragraph</p>`
+`</div>`
 
 ### Comments
 
