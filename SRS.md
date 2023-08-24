@@ -284,7 +284,7 @@ so that, I can maintain the staff member list.<br/>
 maintenance break.
 
 ## Appendix A
-### Glossary### Glossary
+### Glossary
 **SRS:** A software requirements specification (SRS) is a description of a software system to be developed. The
 software requirements specification lays out functional and non-functional requirements, and it may include a
 set of use cases that describe user interactions that the software must provide to the user for perfect interaction.
