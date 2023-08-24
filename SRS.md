@@ -114,78 +114,102 @@ their assigned tasks.
 • A sudden surge in users accessing the platform simultaneously could lead to server traffic overload,
 causing slow response times or crashes.
 • The server cannot control overwhelming volume of server requests.
-5
-Chapter 2
-Overall Description
+
+
+## Chapter 2
+
+### Overall Description
 The users of our web-based application will receive helpful customer services to ease the operations and
 management of our coffee shop. The portal will be used by both customers and staff (baristas and other
 employees). The whole system will be built as a new site from the ground up.
-2.1 User Classes and Characteristics
+
+### 2.1 User Classes and Characteristics
+
 This is a web-based coffee shop management system aimed to enhance online ordering experience for
 customers and help maintain the operations of the coffee shop/cafe. It helps automate various tasks related
 to customer service, management, sales tracking, and more. This application is user friendly so anyone can
 use this application.
-• user can be a customer.
-• user can be a staff.
-• user can be a manager.
-2.2 User Needs
+
+* user can be a customer.
+* user can be a staff.
+* user can be a manager.
+
+### 2.2 User Needs
+
 Customers will use this application when they want to place an order from the coffee shop. They can avail all
 the services on site such as viewing the coffee shop menu, placing multiple orders and viewing or editing their
 order cart. The staff can manage customer orders (by viewing, accepting/rejecting, updating orders) and
 view paycheck details or even their paycheck history. This web-based application will ensure proper and swift
 service delivery to customers and easy the management tasks for the shop staff.
-2.3 Operating Environment
+
+### 2.3 Operating Environment
+
 Below is a list of the Coffee Shop’s Management System’s operating environment:
-• Operating System: Any OS that supports web browsing.
-• Database: MySQL
-• Platform: Python, DJango Framework
-Chapter 2: Overall Description 6
-2.4 Constraints
-• The system must be compatible and consistent with the client’s operating environment, specifically
+* Operating System: Any OS that supports web browsing.
+* Database: MySQL
+* Platform: Python, DJango Framework
+
+### 2.4 Constraints
+
+* The system must be compatible and consistent with the client’s operating environment, specifically
 targeting the Windows platform.
-• The project have to be completed within a two-month time frame.
-2.5 Assumptions
-• Users can understand English.
-• Users have compatible devices that support internet service.
-• Users are familiar with web browsing and can interact with similar websites.
-7
-Chapter 3
-Requirements
-3.1 Functional Requirements
-1. As a customer
-I want to add items to my cart
+* The project have to be completed within a two-month time frame.
+
+### 2.5 Assumptions
+*  Users can understand English.
+*  Users have compatible devices that support internet service.
+*  Users are familiar with web browsing and can interact with similar websites.
+
+# Chapter 3
+
+## Requirements
+
+### 3.1 Functional Requirements
+1.  As a customer<br/>
+I want to add items to my cart<br/>
 so that, I can easily keep track of the products I intend to purchase.
-Confirmation
-• Customers will receive a confirmation message after selecting an item, indicating successful addition
+
+**Confirmation**
+
+*  Customers will receive a confirmation message after selecting an item, indicating successful addition
 to the cart.
-• Customers can view the cart icon to see the quantity of items selected in the cart.
-• Customers can increase or decrease the quantity of item selected.
-2. As a customer
-I want to proceed to checkout after selecting all the items
-so that, I can review my order and provide the necessary information for delivery and payment.
-Confirmation
-• Customers will be presented with a summary of selected items and their total cost upon clicking
+*  Customers can view the cart icon to see the quantity of items selected in the cart.
+*  Customers can increase or decrease the quantity of item selected.
+
+2. As a customer<br/>
+I want to proceed to checkout after selecting all the items<br/>
+so that, I can review my order and provide the necessary information for delivery and payment.<br/>
+
+**Confirmation**
+
+*  Customers will be presented with a summary of selected items and their total cost upon clicking
 the "Checkout" button.
-• Customers have to provide shipping and payment information.
-• Customers can cancel the checkout and go back to view the cart.
-• Customers will see an order confirmation screen displaying all the relevant details upon successful
+*  Customers have to provide shipping and payment information.
+* Customers can cancel the checkout and go back to view the cart.
+*  Customers will see an order confirmation screen displaying all the relevant details upon successful
 checkout.
-3. As a customer
-I want to print a payment slip after completing the checkout process
-so that, I have a physical record of the transaction for my reference.
-Confirmation
-• Customers will be provided an option to print the payment slip after completing check out.
-• Customers have to click the "Print" button to generate a printable payment slip containing the
+
+3. As a customer<br/>
+I want to print a payment slip after completing the checkout process<br/>
+so that, I have a physical record of the transaction for my reference.<br/>
+
+**Confirmation**
+
+*  Customers will be provided an option to print the payment slip after completing check out.
+*  Customers have to click the "Print" button to generate a printable payment slip containing the
 order details, itemized costs, and payment information.
-4. As a customer
-I want to view the menu
-so that, I can decide what to order.
-Chapter 3: Requirements 8
-Confirmation
-• Customer will click on the “Menu” page and view the menu
-5. As a customer
-I want to search for a particular product
-so that, I can find my desired product.
+
+4. As a customer<br/>
+I want to view the menu<br/>
+so that, I can decide what to order.<br/>
+
+**Confirmation**
+* Customer will click on the “Menu” page and view the menu
+
+5. As a customer<br/>
+I want to search for a particular product<br/>
+so that, I can find my desired product.<br/>
+
 Confirmation
 • Customer will click on the “Menu” page
 • Customer will click on the search bar on the top of the page
