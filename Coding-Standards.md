@@ -66,7 +66,7 @@ Always use the minimal, version-less doctype.
 
 **Example:**
 
-<!doctype html>
+`<!doctype html>`
 
 ### Validation:
 
@@ -78,13 +78,15 @@ All tags must be properly closed. For tags that are self-closing, the forward sl
 
 **Example:**
 
-<br />
+`<br />`
 
 ### Attributes and Tags:
 
 All tags and attributes must be written in lowercase.
 
-<img src="image.jpg">
+**Example:**
+
+`<img src="image.jpg">`
 
 ### Quotes:
 
@@ -92,17 +94,18 @@ All attributes must have a value, and must use double or single quotes.
 
 **Example:**
 
-<a href="https://www.google.com">Hello Google!</a>
+`<a href="https://www.google.com">Hello Google!</a>`
 
 ### Indentation:
 
 Use tabs and not spaces. Closing blocks should match the same indentation level as the opening block.
 
 **Example:**
-<div class="myDiv">
-  <h2>Heading</h2>
-  <p>Paragraph</p>
-</div>
+
+'<div class="myDiv">
+   <h2>Heading</h2>
+   <p>Paragraph</p>
+</div>`
 
 ### Comments
 
@@ -110,7 +113,7 @@ It may be more useful to add a comment to the closing tag.
 
 **Example:**
 
-<div class="square"></div> <!--This is a class named square.-->
+`<div class="square"></div> <!--This is a class named square.-->`
 
 
 
