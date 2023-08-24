@@ -1,4 +1,4 @@
-##Coding Standards (Python):
+## Coding Standards (Python):
 ### Naming Conventions:
 
 ### Variable Name:
