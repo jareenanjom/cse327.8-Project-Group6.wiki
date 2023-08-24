@@ -24,3 +24,5 @@
 ### Indentation:
 
 **Example:**
+
+## Coding Standards (HTML):
