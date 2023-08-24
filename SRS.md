@@ -1,21 +1,14 @@
 # Software Requirements Specification for Coffee Shop Management System
 
-**Prepared by:**
-
-Tahiya Tasneem Oishee (2111637642)
-
-Jareen Anjom (2112183042)
-
-Rashik Iram Chowdhury (2111336042)
-
-Kazi Iftakher Rahman (2111261642)
-
-Md Saif Hasan (2111430642))
-
+**Prepared by:**<br/>
+Tahiya Tasneem Oishee (2111637642)<br/>
+Jareen Anjom (2112183042)<br/>
+Rashik Iram Chowdhury (2111336042)<br/>
+Kazi Iftakher Rahman (2111261642)<br/>
+Md Saif Hasan (2111430642))<br/>
 
 North South University
-Software Engineering (CSE327) 
-
+Software Engineering (CSE327) <br/>
 22 August 2023
 
 
