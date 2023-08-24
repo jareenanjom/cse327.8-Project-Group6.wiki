@@ -18,13 +18,16 @@ Constants are typically written in all upper case letters with underscores separ
 **Example:**
 
 PI
+
 GRAVITY
 
 ### Method Name:
 Method names must be in lower case. Multiple word names must be separated with underscores.
 
 **Example:**
+
 def one_function():
+
 ....print("Hello World!")
 
 ### Package and Module Names:
@@ -34,7 +37,9 @@ Package or module name must be in lower case and as minimal as possible. Multi-w
 Pascal casing must be used for class names.
 
 **Example:**
+
 class OneClass:
+
 ....a=21
 
 ### Exception Names:
@@ -44,8 +49,11 @@ The same naming convention for class names can be used. The suffix "Error" must 
 Per indentation level, 4 spaces must be used.
 
 **Example:**
+
 def one_function(
+
 ....a= 1
+
 ....b= 2)
 
 
