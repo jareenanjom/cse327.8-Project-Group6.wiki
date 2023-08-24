@@ -63,23 +63,29 @@ about the features.
 Project Managers need to view the SRS to get an overall update about the project. This will help them
 plan the project within the given time.
 
-• Developers:
+* **Developers:**
 With the help of this SRS, developers can quickly comprehend the project’s purpose, identify areas for
 improvement, and determine whether there is room to include new features or functions.
-• Testers:
+
+* **Testers:**
 Testers can use this SRS to test the software as per requirements. This will make the testing more
 organized as SRS testers can easily get the idea where to look and what error or bug they should be
 looking for.
-• Investors:
+
+* **Investors:**
 The SRS can be used by investors to learn about the product and how it could generate money. Therefore,
 they may determine whether the initiative is practical and whether it has the potential to grow.
-• Marketing Department:
+
+*  **Marketing Department:**
 This SRS may be used by the marketing department to obtain a better sense of what to advertise, what
 the project’s features are, and how those features will benefit the customers or users.
-1.4 Product Scope
+
+### 1.4 Product Scope
+
 Basically this web based application is for a new coffee business to help them manage their system.
 Moreover, it will provide a new way for the coffee-lovers to order their coffee online and enjoy it at ease.
 Benefits:
+
 1. User can browse the menu or search their desired product
 2. User can order coffee from anywhere
 3. Business owners can manage their staff
@@ -87,16 +93,20 @@ Benefits:
 5. Business owners can keep an account of their orders and payments
 6. Workers can keep a track of their orders
 7. Workers can view their paycheck.
+
+
 Objectives:
 1. Develop a sustainable business management system
 2. Build a web application with user friendly interface
 3. Help employees keep a track of their work
+
+
 Goals:
 1. Ensure that business owners can operate on an efficient system
 2. Customers could order coffee online without any trouble
 3. Help employees of the cafe manage their work properly
-Chapter 1: Introduction 4
-1.5 Risk Definition
+
+### 1.5 Risk Definition
 • Poor internet connection could restrain customers from placing orders and workers from completing
 tasks.
 • Technical problems with the worker interface might prevent workers from receiving and completing
