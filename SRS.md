@@ -210,76 +210,83 @@ so that, I can decide what to order.<br/>
 I want to search for a particular product<br/>
 so that, I can find my desired product.<br/>
 
-Confirmation
-• Customer will click on the “Menu” page
-• Customer will click on the search bar on the top of the page
-• Customer types the name of the product
-• If product is found user will be able to view the product on that page
-• If product is not found user will see an error message
-6. As a staff
-I want to view received orders
-so that, I can prepare the received orders of the customers.
-Confirmation
-• Staff will receive a notification whenever an order is placed.
-• Staff can view the orders that the customers have placed.
-• Staff can accept or reject the order.
-• Staff can update the order status.
-7. As a staff
-I want to view paycheck
-so that, I can easily check my earnings and payment details.
-Confirmation
-• Staff will receive a notification when their paycheck is uploaded.
-• Staff can view paycheck information details such as gross pay, bonus and net pay.
-• Staff can view previous paychecks.
-8. As a manager
-I want to add items in the menu
-so that, it attracts more customers.
-Confirmation
-• Manager will receive confirmation that the item has been added to the menu.
-9. As a manager
-I want to delete items from the menu
-so that, I can remove worst reviewed items from the menu.
-Confirmation
-• Manager will receive confirmation that items have been deleted upon deletion.
-10. As a manager
-I want to edit the menu
-so that, I can update the items on the menu.
-Confirmation
-Chapter 3: Requirements 9 • Manager will click on the "Edit Menu"
-• Manager will be able to update the item price, name and picture.
-11. As a manager
-I want to remove/add staff members
-so that, I can maintain the staff member list.
-Confirmation
-• Manager can add or approve staff members
-• Manager can remove staff members
-• Manager will receive confirmation that items have been deleted upon deletion.
-3.2 Non Functional Requirements
-Performance Requirements:
-• The system will be able to handle large traffic without crashing.
-• Response time per feature will be less than 3 seconds.
-Security Requirements:
-• Database must be secure to use.
-• Data of the customers/employees must not be vulnerable to data theft.
-Safety Requirements:
-• System must not do any miscalculation while confirming orders.
-• System will not cause harm to human users.
-Error Handling:
-• OS must handle all the expected and unexpected errors in ways that prevents data loss and long
+**Confirmation**
+*  Customer will click on the “Menu” page
+* Customer will click on the search bar on the top of the page
+*  Customer types the name of the product
+*  If product is found user will be able to view the product on that page
+*  If product is not found user will see an error message
+
+6. As a staff<br/>
+I want to view received orders<br/>
+so that, I can prepare the received orders of the customers.<br/>
+
+**Confirmation**
+*  Staff will receive a notification whenever an order is placed.
+* Staff can view the orders that the customers have placed.
+*  Staff can accept or reject the order.
+* Staff can update the order status.
+
+7. As a staff<br/>
+I want to view paycheck<br/>
+so that, I can easily check my earnings and payment details.<br/>
+
+**Confirmation**
+*  Staff will receive a notification when their paycheck is uploaded.
+*  Staff can view paycheck information details such as gross pay, bonus and net pay.
+*  Staff can view previous paychecks.
+
+8. As a manager<br/>
+I want to add items in the menu<br/>
+so that, it attracts more customers.<br/>
+
+**Confirmation**
+*  Manager will receive confirmation that the item has been added to the menu.
+
+9. As a manager<br/>
+I want to delete items from the menu<br/>
+so that, I can remove worst reviewed items from the menu.<br/>
+
+**Confirmation**
+*  Manager will receive confirmation that items have been deleted upon deletion.
+
+10. As a manager<br/>
+I want to edit the menu<br/>
+so that, I can update the items on the menu.<br/>
+
+**Confirmation**
+*  Manager will click on the "Edit Menu"
+* Manager will be able to update the item price, name and picture.
+
+11. As a manager<br/>
+I want to remove/add staff members<br/>
+so that, I can maintain the staff member list.<br/>
+**Confirmation**
+*  Manager can add or approve staff members
+*  Manager can remove staff members
+*  Manager will receive confirmation that items have been deleted upon deletion.
+
+## 3.2 Non Functional Requirements
+### Performance Requirements:
+*  The system will be able to handle large traffic without crashing.
+*  Response time per feature will be less than 3 seconds.
+
+### Security Requirements:
+*  Database must be secure to use.
+*  Data of the customers/employees must not be vulnerable to data theft.
+
+### Safety Requirements:
+* System must not do any miscalculation while confirming orders.
+* System will not cause harm to human users.
+
+### Error Handling:
+* OS must handle all the expected and unexpected errors in ways that prevents data loss and long
 maintenance break.
-Appendices
-10
-11
-Appendix A
-Glossary
-SRS: A software requirements specification (SRS) is a description of a software system to be developed. The
+
+## Appendix A
+### Glossary### Glossary
+**SRS:** A software requirements specification (SRS) is a description of a software system to be developed. The
 software requirements specification lays out functional and non-functional requirements, and it may include a
 set of use cases that describe user interactions that the software must provide to the user for perfect interaction.
 
 
-North South University
-Software Engineering (CSE - 327.08)
-22 Aug 2023
-***
-
-***
