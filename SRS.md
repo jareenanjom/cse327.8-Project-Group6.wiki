@@ -29,28 +29,40 @@ their rising demand, the coffee shops have to exert additional diligence to meet
 customers. To efficiently manage a myriad of operations and services within a coffee shop, a robust
 management system is essential. This document outlines the functionalities, features, and constraints of such
 a system that aims to improve a daily operations of a coffee shop.
-1.1 Purpose
+
+### 1.1 Purpose
 The primary purpose of a Coffee Shop Management System is to provide a comprehensive solution that
 enhances the various operations of a coffee shop. Some of the key purposes of such a system include: Order
 and Sales Management, Menu Customization, Employee Management, Performance Monitoring, Enhanced
 Customer Service and Efficient Billing.
+
 A Coffee Shop Management System essentially aims to facilitate the management of coffee shops. It helps
 the coffee shops to offer exceptional customer service, establish systematic work distribution between staff
 and stimulate business growth.
-1.2 Intended Audience
+
+### 1.2 Intended Audience
 • Clients
+
 • Project Managers
+
 • Developers
+
 • Testers
+
 • Investors
+
 • Marketing Department
-1.3 Intended Use
-• Clients:
+
+### 1.3 Intended Use
+
+* **Clients:**
 Clients can use this SRS to make sure all their requirements are met. They can also give their feedback
 about the features.
-Chapter 1: Introduction 3 • Project Managers:
+
+* **Project Managers:**
 Project Managers need to view the SRS to get an overall update about the project. This will help them
 plan the project within the given time.
+
 • Developers:
 With the help of this SRS, developers can quickly comprehend the project’s purpose, identify areas for
 improvement, and determine whether there is room to include new features or functions.
