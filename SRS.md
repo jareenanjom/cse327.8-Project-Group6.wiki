@@ -1,46 +1,28 @@
+# Software Requirements Specification for Coffee Shop Management System
 
-[CSE327_Group_6_SRS.pdf](https://github.com/jareenanjom/cse327.8-Project-Group6/files/12418132/CSE327_Group_6_SRS.pdf)
+**Prepared by:**
 
-
-
-# **Software Requirements Specification**
-# **for**
-
-## Coffee Shop Management System
-
-Prepared by:
 Tahiya Tasneem Oishee (2111637642)
+
 Jareen Anjom (2112183042)
+
 Rashik Iram Chowdhury (2111336042)
+
 Kazi Iftakher Rahman (2111261642)
+
 Md Saif Hasan (2111430642))
+
+
 North South University
-Software Engineering (CSE327)
+Software Engineering (CSE327) 
 
 22 August 2023
 
-1
-## Contents
-1 Introduction 2
-1.1 Purpose . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
-1.2 Intended Audience . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
-1.3 Intended Use . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
-1.4 Product Scope . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
-1.5 Risk Definition . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4
-2 Overall Description 5
-2.1 User Classes and Characteristics . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5
-2.2 User Needs . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5
-2.3 Operating Environment . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5
-2.4 Constraints . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6
-2.5 Assumptions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6
-3 Requirements 7
-3.1 Functional Requirements . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
-3.2 Non Functional Requirements . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9
-Appendices 10
-A Glossary 11
-2
-Chapter 1
-Introduction
+
+# Chapter 1
+
+## Introduction
+
 Coffee shops are becoming increasingly popular among the people of Dhaka city. They have become more
 than just places to enjoy a cup of coffee. They are social hubs, work spaces, and havens for relaxation. With
 their rising demand, the coffee shops have to exert additional diligence to meet the expectations of the
@@ -252,3 +234,6 @@ set of use cases that describe user interactions that the software must provide 
 North South University
 Software Engineering (CSE - 327.08)
 22 Aug 2023
+***
+
+***
