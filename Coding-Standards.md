@@ -7,7 +7,9 @@ All variable names must be in lower case. If the variable is multi-worded, it mu
 **Example:**
 
 has_lastname
+
 variable_one
+
 set_price
 
 ### Constants Name:
