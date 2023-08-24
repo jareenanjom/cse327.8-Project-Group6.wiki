@@ -3,6 +3,7 @@
 
 ### Variable Name:
 All variable names must be in lower case. If the variable is multi-worded, it must be named as such: "underscores_and_lowercase". For Boolean type variables, start with "is/has/have".
+
 **Example:**
 has_lastname
 variable_one
