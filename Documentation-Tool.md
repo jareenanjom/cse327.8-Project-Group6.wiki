@@ -6,7 +6,7 @@ Link: [Installation](https://www.youtube.com/watch?v=klNmZOOpSos)<br/>
 For more info: https://www.sphinx-doc.org/en/master/usage/installation.html#windows
 
 ## Using Sphinx:
-Follow the steps showed in the YouTube Video below to have an idea about how to generate documentation from python source codes using “Sphnix” documentation tool (Link Given):<br/>
+To get an idea of how to create documentation from Python source codes using the "Sphnix" documentation tool, follow the instructions in the YouTube video below. (Link Given):<br/>
 Link: [Using Sphinx](https://www.youtube.com/watch?v=PJ9nM7HoQ-Y&fbclid=IwAR0STmIME5cZv0O-qqnKFojjjGu2IyjCuYAfFmpWMkWSrhkQXiSNDJ87h-0)
 
 ### Source Code Documentation Example:
