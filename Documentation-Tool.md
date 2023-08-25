@@ -1,7 +1,7 @@
 # Documentation Tool: Sphinx
 
 ## Installation Process:
-Follow the steps showed in the YouTube Video below (Link Given):<br/>
+Step by step guideline (Link Given):<br/>
 Link: [Installation](https://www.youtube.com/watch?v=klNmZOOpSos)<br/>
 For more info: https://www.sphinx-doc.org/en/master/usage/installation.html#windows
 
