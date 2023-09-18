@@ -20,12 +20,7 @@
 * Complete Sequence Diagrams
 * Complete Database Schema
 
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
 
-Action | Allocated team member(s) | Deadline
--- | -- | --
 <html>
 <body>
 <!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
