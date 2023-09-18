@@ -35,6 +35,7 @@ Sequence Diagram 2 | KIR | 19/09/2023
 Sequence Diagram 3| TTO | 19/09/2023
 Sequence Diagram 4 | SH | 19/09/2023
 Sequence Diagram 5| JA | 19/09/2023
+Database Scheme| TTO, JA, RIC, KIR, SH | 19/09/2023
 
 <!--EndFragment-->
 </body>
