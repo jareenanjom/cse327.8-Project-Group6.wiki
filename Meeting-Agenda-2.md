@@ -1,4 +1,4 @@
-**Date/Location:** 16-Sep-2023, Slack
+**Date/Location:** 17-Sep-2023, Slack
 
 **Information Updates/Reminders**
 =============================
