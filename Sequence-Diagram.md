@@ -1,5 +1,6 @@
 # Diagram 1
-## Title:
+## Title: Add to Cart
+![seqdiagram1](https://github.com/jareenanjom/cse327.8-Project-Group6/assets/145363785/17efb13f-c26f-4576-9aa0-ce332f3e66b8)
 
 # Diagram 2
 ## Title:
