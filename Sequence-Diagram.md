@@ -6,7 +6,9 @@
 ## Title:
 
 # Diagram 3
-## Title:
+## Title: View Orders
+![sequence diagram 3](https://github.com/jareenanjom/cse327.8-Project-Group6/assets/142433494/09641d96-a815-49af-acf6-da78bb0ab33a)
+
 
 # Diagram 4
 ## Title:
