@@ -2,23 +2,23 @@
 
 ## 4. Title: View menu<br>
 
-Actor: Customer<br>
+**Actor:** Customer<br>
 
-Scenario:<br>
+**Scenario:**<br>
 1. Customer enters the homepage with or without logging in and then clicks on the
 “Menu” button.<br>
 2. Customer gets redirected to another page containing the whole menu.<br>
 3. Customers can browse through the menu to find out different food items.<br>
 
-Exception:<br>
+**Exception:**<br>
 1. Page may not load due to internet issues.<br>
 2. Menu items may not appear due to database error.<br>
 
-Precondition:<br>
+**Precondition:**<br>
 1. Must have proper internet connection.<br>
 2. Page must load completely to view all the items.<br>
 
-Postcondition:<br>
+**Postcondition:**<br>
 1. Successful: The page loads properly and the menu is presented.<br>
 2. Unsuccessful: Due to connection failure, the page is not loaded.<br>
 3. Exception: Same page is maintained when reloaded.<br>
@@ -26,28 +26,28 @@ Postcondition:<br>
 
 ## 5. Title: Search<br>
 
-Actor: Customer<br>
+**Actor:** Customer<br>
 
-Scenario:<br>
+**Scenario:**<br>
 1. Customer enters the homepage with or without logging in and then clicks on the
 “Menu” button.<br>
 2. Customer gets redirected to another page containing the menu and at the top of
 the page, there will be a search bar.<br>
 3. Customers can type what they want and matching item(s) will appear below.<br>
 
-Exception:<br>
+**Exception:**<br>
 1. Page may not load due to internet issues.<br>
 2. Products that do not match with customer’s inputwill now appear.<br>
 3. Misspelled items may show an error message.<br>
 4. Menu items may not appear due to database error.<br>
 
-Precondition:<br>
+**Precondition:**<br>
 
 1. Must have proper internet connection.<br>
 2. Must type the name of the item correctly.<br>
 3. Page must load completely to use the search bar.<br>
 
-Postcondition:<br>
+**Postcondition:**<br>
 1. Successful: The input given is matched and the item(s) are presented.<br>
 2. Unsuccessful: Due to name not matching with menu, no item is shown.<br>
 3. Exception: Customer misspelled the item name.<br>
