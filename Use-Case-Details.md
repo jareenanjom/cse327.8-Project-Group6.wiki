@@ -52,6 +52,52 @@ the page, there will be a search bar.<br>
 2. Unsuccessful: Due to name not matching with menu, no item is shown.<br>
 3. Exception: Customer misspelled the item name.<br>
 
+## 6. Title: View received orders <br>
+
+**Actor:** Staff<br>
+**Scenario:**<br>
+1. Staff will login to see the received orders.
+2. Staff will click on 'View Orders'.
+3. If staff wants to accept an order, he will click on 'Accept Order'.
+4. Paycheck will be updated.
+5. Staff will receive notification that paycheck was updated.
+6. If staff wants to decline an order, he will click on 'Decline Order'.
+7. Order of the customer will be cancelled.<br>
+
+**Exception:**<br>
+1. Handling too many users requests at the same time can slow down server.
+
+**Precondition:**<br>
+1. Staff will have internet connectivity.
+2. Staff will be registered.
+3. Staff will be logged in.
+
+**Postcondition:**<br>
+1. Successful: Staff will receive a notification whenever an order is placed.
+2. Unsuccessful: Due to network error or heavy traffic, staff cannot see the received orders. Staff can refresh the page or check their internet connectivity.
+<br>
+
+## 7. Title: View paycheck <br>
+
+**Actor:** Staff<br>
+**Scenario:**<br>
+1. Staff will click on 'Paycheck' to see their paychecks.
+2. Staff will be able to see their current and all other previous paychecks.
+3. Staff will be able to click on 'Print Paycheck' to print their paychecks.
+
+**Exception:**<br>
+1. If any updates are made while viewing the paycheck, database error will show up. 
+
+**Precondition:**<br>
+1. Staff will have internet connectivity.
+2. Staff will be registered.
+3. Staff will be logged in.
+
+**Postcondition:**<br>
+1. Successful: Staff will receive a notification whenever their paychecks are updated.
+2. Unsuccessful: Staff will encounter an error and will return to the main page.<br>
+
+
 ## 10. Title: Edit Menu Items <br>
 
 **Actor:** Manager<br>
