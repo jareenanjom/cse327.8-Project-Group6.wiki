@@ -1,5 +1,76 @@
 # Use Case Details <br>
 
+## 1. Title: Add to cart
+
+**Actor:** Customer<br>
+
+**Scenario:**<br>
+1. Customer can add items from the menu to the cart.<br>
+2. Customer needs to visit the menu page after login.<br>
+3. Customer can select their preferred items by clicking on the items in the menu.<br>
+4. Customer can add or remove quantity or items selected in the cart by clicking the "+" and "-" buttons.<br>
+
+**Exception:**<br>
+1. The page may not load due to internet issues.<br>
+2. Menu items may not appear due to database error.<br>
+
+**Precondition:**<br>
+1. Customers must have a proper internet connection.<br>
+2. Customer needs to log in to the homepage page to use the "Add to cart" button.<br>
+
+**Postcondition:**<br>
+1. Successful: The selected items are successfully added or removed from the cart.<br>
+2. Unsuccessful: No items are added to the cart due to connection failure and stay on the menu page.<br>
+3. Exception: Same page is maintained when reloaded.<br>
+
+## 2. Title: Checkout
+
+**Actor:** Customer<br>
+
+**Scenario:**<br>
+1. Customer can purchase items selected by proceeding to checkout.<br>
+2. Customer is shown an order summary, including the items selected, quantity, and total price.<br>
+3. Customer can edit quantity from add to cart.<br>
+4. Customer needs to input address details.<br>
+5. Customer can choose the payment method through cash or card.<br>
+6. System will validate payment and address details and provide a unique order number for tracking.<br>
+
+**Exception:**<br>
+1. The checkout page may not load due to internet issues.<br>
+2. Selected items may not appear due to database error.<br>
+3. Inaccurate card information is not accepted.<br>
+
+**Precondition:**<br>
+1. Customers must have a proper internet connection.<br>
+2. Customer must log in.<br>
+3. Checkout will not proceed if no items are added to the cart.<br>
+
+**Postcondition:**<br>
+1. Successful: The items are successfully purchased, and a notification is shown with the option to print the payment slip.<br>
+2. Unsuccessful: Due to connection failure or inaccurate information, transaction is not completed and stay on the checkout page.<br>
+3. Exception: Same page is maintained when reloaded.<br>
+
+
+## 3. Title: Print payment slip
+**Actor:** Customer<br>
+
+**Scenario:**<br>
+1. Customer can choose to print the payment slip to keep track of the order details.<br>
+2. Customer can click the "Print payment slip" button to generate a printable payment slip containing the order number, itemized costs, and payment information.<br>
+
+**Exception:**<br>
+1. The page may not load due to internet issues.<br>
+2. Too many requests can result in an error.<br>
+
+**Precondition:**<br>
+1. Customers must have a proper internet connection.<br>
+2. Customers must be logged in and have completed checkout.<br>
+
+**Postcondition:**<br>
+1. Successful: The printable payment slip is successfully generated.<br>
+2. Unsuccessful: The slip is not generated due to connection failure and stays on the checkout page.<br>
+3. Exception: Same page is maintained when reloaded.<br>
+
 ## 4. Title: View menu<br>
 
 **Actor:** Customer<br>
