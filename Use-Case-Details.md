@@ -1,5 +1,42 @@
 # Use Case Details <br>
-
+Title: View menu
+Actor: Customer
+Scenario:
+1. Customer enters the homepage with or without logging in and then clicks on the
+“Menu” button.
+2. Customer gets redirected to another page containing the whole menu.
+3. Customers can browse through the menu to find out different food items.
+Exception:
+1. Page may not load due to internet issues.
+2. Menu items may not appear due to database error.
+Precondition:
+1. Must have proper internet connection.
+2. Page must load completely to view all the items.
+Postcondition:
+1. Successful: The page loads properly and the menu is presented.
+2. Unsuccessful: Due to connection failure, the page is not loaded.
+3. Exception: Same page is maintained when reloaded.
+Title: Search
+Actor: Customer
+Scenario:
+1. Customer enters the homepage with or without logging in and then clicks on the
+“Menu” button.
+2. Customer gets redirected to another page containing the menu and at the top of
+the page, there will be a search bar.
+3. Customers can type what they want and matching item(s) will appear below.
+Exception:
+1. Page may not load due to internet issues.
+2. Products that do not match with customer’s inputwill now appear.
+3. Misspelled items may show an error message.
+4. Menu items may not appear due to database error.
+Precondition:
+1. Must have proper internet connection.
+2. Must type the name of the item correctly.
+3. Page must load completely to use the search bar.
+Postcondition:
+1. Successful: The input given is matched and the item(s) are presented.
+2. Unsuccessful: Due to name not matching with menu, no item is shown.
+3. Exception: Customer misspelled the item name.
 
 ## 10. Title: Edit Menu Items <br>
 
