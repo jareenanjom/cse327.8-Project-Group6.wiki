@@ -19,7 +19,7 @@ Postcondition:
 3. Exception: Same page is maintained when reloaded.
 
 
-## 6. Title: Search
+## 5. Title: Search
 Actor: Customer
 Scenario:
 1. Customer enters the homepage with or without logging in and then clicks on the
