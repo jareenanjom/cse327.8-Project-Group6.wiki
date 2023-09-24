@@ -13,7 +13,10 @@
 
 
 # Diagram 4
-## Title:
+## Title: Create Menu
+![create_seq](https://github.com/jareenanjom/cse327.8-Project-Group6/assets/128313342/5e92872b-4dfd-4939-900b-2d7d1eedf6b7)
+
+
 
 # Diagram 5
 ## Title: Edit Menu
