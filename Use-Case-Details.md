@@ -98,6 +98,62 @@ the page, there will be a search bar.<br>
 2. Unsuccessful: Staff will encounter an error and will return to the main page.<br>
 
 
+##  8. Title: Create Menu <br>
+
+**Primary Actor:** Manager <br>
+**Scenario:** <br>
+1. Manager clicks the "Create Menu" option. <br>
+2. Manager can add the necessary menu items and their details in the menu. <br>
+3. Manager saves the new menu. <br> <br>
+
+
+**Exception:** <br>
+
+1. Invalid information during menu creation. <br>
+2. System experiences technical issues such as database errors or server downtime. <br> <br>
+
+**Preconditions:** <br>
+
+1. The Coffee Shop Management System is operational. <br>
+2. Manager is logged into the system with appropriate permissions. <br>
+3. Manager has access to the necessary menu items and their details. <br> <br>
+
+
+**Postconditions:** <br>
+
+1. Successful: A new menu is created and added to the Coffee Shop Management System. <br>
+2. Unsuccessful: Stays in the same page, don't create menu showing failure message. <br>
+3. Exception: Stays in the same page if possible. <br>
+
+
+##  9. Title: Delete Menu <br>
+
+**Primary Actor:** Manager <br>
+**Scenario:** <br>
+1. Manager clicks the "Delete Menu" option. <br>
+2. Manager can delete all the items and their details in the menu. <br>
+3. Manager confirms the deletion of the menu. <br> <br>
+
+**Exception:** <br>
+
+1. The system experiences technical issues during the menu deletion process, such as database errors or server downtime. <br>
+2. Deletion of a menu with active orders. <br>
+3. Confirmation cancellation. <br> <br>
+
+**Preconditions:** <br>
+
+1. The Coffee Shop Management System is operational. <br>
+2. Manager is logged into the system with appropriate permissions. <br>
+3. Existing menu in the system that can be deleted. <br> <br>
+
+
+**Postconditions:** <br>
+
+1. Successful: Selected menu is permanently deleted from the Coffee Shop Management System. <br>
+2. Unsuccessful: Stays in the same page, don't delete menu showing failure message. <br>
+3. Exception: Stays in the same page if possible. <br> <br>
+
+
 ## 10. Title: Edit Menu Items <br>
 
 **Actor:** Manager<br>
