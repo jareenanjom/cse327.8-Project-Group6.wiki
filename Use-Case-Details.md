@@ -1,5 +1,6 @@
 # Use Case Details <br>
-Title: View menu
+
+## 4. Title: View menu
 Actor: Customer
 Scenario:
 1. Customer enters the homepage with or without logging in and then clicks on the
@@ -16,7 +17,9 @@ Postcondition:
 1. Successful: The page loads properly and the menu is presented.
 2. Unsuccessful: Due to connection failure, the page is not loaded.
 3. Exception: Same page is maintained when reloaded.
-Title: Search
+
+
+## 6. Title: Search
 Actor: Customer
 Scenario:
 1. Customer enters the homepage with or without logging in and then clicks on the
