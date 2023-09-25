@@ -5,3 +5,4 @@ UI Design
 ![managerstaffportaleuidraft](https://github.com/jareenanjom/cse327.8-Project-Group6/assets/142432195/90d5e2b3-4caa-48f8-a90e-dccacea22959)
 ![orders](https://github.com/jareenanjom/cse327.8-Project-Group6/assets/142433494/db02eb5a-98e7-4da2-850e-17cc31fcfeaf)
 ![paycheck](https://github.com/jareenanjom/cse327.8-Project-Group6/assets/142433494/59937018-1885-4597-91b8-080a5f9dacaa)
+![Untitled design](https://github.com/jareenanjom/cse327.8-Project-Group6/assets/128313342/c83dd2bf-a346-4249-8fb4-f6033dd76bdb)
