@@ -19,16 +19,16 @@
 
 Action | Allocated team member(s) | Deadline
 -- | -- | --
-Function #1 | RIC | 25/10/2023
-Function #2 | RIC | 25/10/2023
-Function #1 | KIR | 25/10/2023
-Function #2 | KIR | 25/10/2023
-Function #1| TTO | 25/10/2023
-Function #2| TTO | 25/10/2023
-Function #1 | SH | 25/10/2023
-Function #2 | SH | 25/10/2023
-Function #1| JA | 25/10/2023
-Function #2| JA | 25/10/2023
+Add to Cart | RIC | 25/10/2023
+Checkout | RIC | 25/12023
+View Menu | KIR | 25/10/2023
+Search Menu Items| KIR | 25/10/2023
+View Received Orders | TTO | 25/10/2023
+View Paycheck | TTO | 25/10/2023
+Create Menu Items | SH | 25/10/2023
+Delete Menu Items | SH | 25/10/2023
+Edit Menu Items | JA | 25/10/2023
+Remove/Add Staff Members | JA | 25/10/2023
 
 
 <!--EndFragment-->
