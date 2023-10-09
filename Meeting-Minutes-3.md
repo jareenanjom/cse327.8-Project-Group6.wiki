@@ -20,7 +20,7 @@
 Action | Allocated team member(s) | Deadline
 -- | -- | --
 Add to Cart | RIC | 25/10/2023
-Checkout | RIC | 25/12023
+Checkout | RIC | 25/10/23
 Print Payment Slip | RIC | 25/10/23
 View Menu | KIR | 25/10/2023
 Search Menu Items| KIR | 25/10/2023
