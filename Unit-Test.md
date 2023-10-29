@@ -16,12 +16,12 @@ In Pytest, a test suite is not explicitly defined as it is in some other testing
 The runner in Pytest is the component responsible for executing the tests, collecting results, and producing reports. This is typically handled by the Pytest command-line tool or integrated with continuous integration systems for test execution.
 
 Example: <br>
-`# test_example.py`<br>
+```# test_example.py`<br>
 `def test_addition():`<br>
     `assert 1 + 2 == 3`<br>
 
 `def test_subtraction():`<br>
-    `assert 5 - 2 == 3`<br>
+    `assert 5 - 2 == 3`<br>```
 
 
 ## Usage:
